@@ -22,11 +22,11 @@ Use [x] for passed, [~] for active, [ ] for ready or queued, [!] for a blocked d
 - [x] C06 Design feedback and intervention rules
 - [x] C07 Specify retention, versioning and restore
 - [x] C08 Connect editable pilot outputs and test stage routes
-- [~] D01 Define metadata and instantiate reusable templates
-- [ ] D02 Enumerate Run 2 assets, sidecars and dependency order
-- [ ] D03 Write kickoff, execution prompt and agent gate
-- [ ] D04 Validate templates, slot graph and indexes
-- [ ] E01 Run strict structural, link and integrity checks
+- [x] D01 Define metadata and instantiate reusable templates
+- [x] D02 Enumerate Run 2 assets, sidecars and dependency order
+- [x] D03 Write kickoff, execution prompt and agent gate
+- [x] D04 Validate templates, slot graph and indexes
+- [~] E01 Run strict structural, link and integrity checks
 - [ ] E02 Cold walk all stages and resolve defects
 - [ ] E03 Test packaging and compare extracted files
 - [ ] E04 Finalize local handoff, rebuild and verify ZIP
