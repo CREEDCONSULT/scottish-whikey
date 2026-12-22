@@ -1,15 +1,12 @@
 ---
 type: checkpoint
-status: run_1_complete
+status: run_2_in_progress
 ---
-# Run 1 release
+# Run 2
+STATUS: RUN_2_IN_PROGRESS
 
-STATUS: RUN_1_COMPLETE
-
-- Phase Run 1 release
-- Last completed step R04 • synchronized baseline verified in clean extraction
-- Exact next step verify this release against published main before transition
-- Updated UTC 2026-12-22T11:53:20Z
-- Verified GitHub parent `2feb705920f8f1820cacd309fdb8b8fb7459258f`
-- Validation walk passed, 0 broken links, 35 future slots, clean ZIP check. The containing release commit is identified by its published ref.
-- Read [queue](OPEN_TASKS.md) second. Apply [transition protocol](../01_governance/continuity.md) before any generation.
+- Updated UTC 2026-12-22T11:53:56Z
+- Foundation GitHub commit a78ac5455a2d368430850e2cafe543415e47342c
+- Last completed step R04
+- Exact next step B01
+- Validation all four gates passed. [Queue](OPEN_TASKS.md)

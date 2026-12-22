@@ -34,3 +34,43 @@ Use [x] for passed, [~] for active, [ ] for ready or queued, [!] for a blocked d
 - [x] R02 Integrate without clobbering existing work and synchronize local checkpoints
 - [x] R03 Set RUN_1_COMPLETE, rebuild and verify archive, commit and push final state
 - [x] R04 Verify remote tip, archive blob and clean checkout
+
+## Run 2 • build and check review editions
+
+- [~] B01 Five named colors and type scale
+- [ ] B02 Headline, caption and numeral proof
+- [ ] B03 Full horizontal name
+- [ ] B04 Compact two-line lockup
+- [ ] B05 Small SW symbol
+- [ ] B06 Ink mark on light
+- [ ] B07 Paper mark on dark
+- [ ] B08 Usage and accessibility
+- [ ] C01 Neutral portrait
+- [ ] C02 Left three-quarter
+- [ ] C03 Right three-quarter
+- [ ] C04 Side profile
+- [ ] C05 Full standing silhouette
+- [ ] C06 Seated posture
+- [ ] C07 Expression contact sheet
+- [ ] C08 Prop study
+- [ ] C09 Tailored wardrobe
+- [ ] C10 Walking wardrobe
+- [ ] C11 Approved character sheet
+- [ ] S01 Warm desk plate
+- [ ] S02 Formal committee room
+- [ ] S03 Rainy city plate
+- [ ] S04 Office inserts
+- [ ] S05 Lighting continuity
+- [ ] V01 Profile crop
+- [ ] V02 Wide channel header
+- [ ] V03 Editable vertical cover
+- [ ] V04 Two-line caption template
+- [ ] V05 Independent and sponsored variants
+- [ ] V06 Presenter identification
+- [ ] V07 Closing slate
+- [ ] V08 Explainer diagram
+- [ ] V09 Pilot cover proof
+- [ ] V10 Planning contact sheet
+- [ ] V11 Kit inventory
+- [ ] T01 Run second walk and asset audit
+- [ ] T02 Package and synchronize full repository
