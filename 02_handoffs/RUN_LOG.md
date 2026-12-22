@@ -123,3 +123,27 @@ https://github.com/CREEDCONSULT/scottish-whikey.git • native clone failed cert
 - 2026-12-22T12:00:06Z | B07 | run2/output/b07/v01/mono-light.svg | 7952x1040 • decoded • SHA-256 6cf7ab570edc1332bbc8f8e3e07e8b62e0067fc608abd50c53b545e3cd740c3b • review
 
 - 2026-12-22T12:00:06Z | B08 | run2/output/b08/v01/brand-guide.pdf | 2 pages at 600x800 pt • decoded • SHA-256 c97e83e555cf79ff5b6052a33d5307fed9df9e179020d2738b0889b59c6ccfa6 • review
+
+- 2026-12-22T12:02:22Z | C | Verified preceding publication 195d1dd1d5a1e347bdb8283ce03ddfdfef2aeb11. Updated shared queue, checkpoint, decisions and run2 routes. Per-slot entries include the named artifact plus card.md, prompt.md, qa.md, CONTEXT.md and check.md in its version folder and a slot contract above.
+
+- 2026-12-22T12:02:22Z | C01 | run2/output/c01/v01/front.png | 2048x2048 • decoded • SHA-256 fe1b346f77681421a0b179700b508e696831c9706f1077268b2f1a3215cf4532 • review
+
+- 2026-12-22T12:02:22Z | C02 | run2/output/c02/v01/left.png | 2048x2048 • decoded • SHA-256 f6b14a0c5123f27f14c388bdfb0c10ba4cf3bb576233fb58ae4d1311177bf796 • review
+
+- 2026-12-22T12:02:22Z | C03 | run2/output/c03/v01/right.png | 2048x2048 • decoded • SHA-256 44ad0cbccf34b71253fd9ac8ff15ec5a664ffb0685b40dc9b7da0eacc081dccc • review
+
+- 2026-12-22T12:02:22Z | C04 | run2/output/c04/v01/profile.png | 2048x2048 • decoded • SHA-256 a3d8e98ad10d62bf2e4f75cdeea7e6ff5e451f0faf8a79ba6acea2422f2771eb • review
+
+- 2026-12-22T12:02:22Z | C05 | run2/output/c05/v01/body.png | 2160x3840 • decoded • SHA-256 832912930f4f5344c40037f78907a40540d71c86580d9731a083141011053c0e • review
+
+- 2026-12-22T12:02:22Z | C06 | run2/output/c06/v01/seated.png | 2160x3840 • decoded • SHA-256 f06d7805fb8e011f443470b8a2dd6ed8bb74ef6171069569cea9c09e880016b0 • review
+
+- 2026-12-22T12:02:22Z | C07 | run2/output/c07/v01/expressions.png | 3072x2048 • decoded • SHA-256 0747843c058151f439ee7fb4b6f0d57b3c1c917503723818b9a89f24b44f5b0e • review
+
+- 2026-12-22T12:02:22Z | C08 | run2/output/c08/v01/hands.png | 2048x2048 • decoded • SHA-256 6ea194c8aa3f88769c8ce23bb828fc2342e29df868c1c46a47a90992ec863013 • review
+
+- 2026-12-22T12:02:22Z | C09 | run2/output/c09/v01/bureau-look.png | 2160x3840 • decoded • SHA-256 c2b48cd4462b34241a14713c8f7f9833f98b349a604d411380de16c598a884a1 • review
+
+- 2026-12-22T12:02:22Z | C10 | run2/output/c10/v01/city-look.png | 2160x3840 • decoded • SHA-256 8ec5618bf7a82da960fb370d7b1f0f694732db0cb11127ec1ee419e2c76cf1bb • review
+
+- 2026-12-22T12:02:22Z | C11 | run2/output/c11/v01/continuity.pdf | 3 pages at 600x800 pt • decoded • SHA-256 b60b6134b38e7b3c77dd44d6368f8f3881d12b411baa17aa55e1b0591d09e069 • review

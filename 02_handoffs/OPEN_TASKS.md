@@ -45,18 +45,18 @@ Use [x] for passed, [~] for active, [ ] for ready or queued, [!] for a blocked d
 - [x] B06 Ink mark on light
 - [x] B07 Paper mark on dark
 - [x] B08 Usage and accessibility
-- [~] C01 Neutral portrait
-- [ ] C02 Left three-quarter
-- [ ] C03 Right three-quarter
-- [ ] C04 Side profile
-- [ ] C05 Full standing silhouette
-- [ ] C06 Seated posture
-- [ ] C07 Expression contact sheet
-- [ ] C08 Prop study
-- [ ] C09 Tailored wardrobe
-- [ ] C10 Walking wardrobe
-- [ ] C11 Approved character sheet
-- [ ] S01 Warm desk plate
+- [x] C01 Neutral portrait
+- [x] C02 Left three-quarter
+- [x] C03 Right three-quarter
+- [x] C04 Side profile
+- [x] C05 Full standing silhouette
+- [x] C06 Seated posture
+- [x] C07 Expression contact sheet
+- [x] C08 Prop study
+- [x] C09 Tailored wardrobe
+- [x] C10 Walking wardrobe
+- [x] C11 Approved character sheet
+- [~] S01 Warm desk plate
 - [ ] S02 Formal committee room
 - [ ] S03 Rainy city plate
 - [ ] S04 Office inserts

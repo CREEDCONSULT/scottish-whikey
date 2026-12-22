@@ -10,7 +10,7 @@ status: active
 - Reference (every run) `../01_governance/gates.md`
 
 ## Process
-Start with [positioning](brand.md). Use [the ledger](output/CONTEXT.md) to open exactly one version and check its dependencies.
+Start with [positioning](brand.md). Use [the ledger](output/CONTEXT.md) to open exactly one version and check its dependencies. [Dante bible](character.md) covers performance.
 
 ## Outputs
 [Review files](output/CONTEXT.md). The original [manifest](../run2_prep/manifest.md) controls the filenames.
