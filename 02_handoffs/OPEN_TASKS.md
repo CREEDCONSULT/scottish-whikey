@@ -30,7 +30,7 @@ Use [x] for passed, [~] for active, [ ] for ready or queued, [!] for a blocked d
 - [x] E02 Cold walk all stages and resolve defects
 - [x] E03 Test packaging and compare extracted files
 - [x] E04 Finalize local handoff, rebuild and verify ZIP
-- [~] R01 Recheck exact target access and inventory remote before any write
-- [!] R02 Integrate without clobbering existing work and synchronize local checkpoints
+- [x] R01 Recheck exact target access and inventory remote before any write
+- [~] R02 Integrate without clobbering existing work and synchronize local checkpoints
 - [!] R03 Set RUN_1_COMPLETE, rebuild and verify archive, commit and push final state
 - [!] R04 Verify remote tip, archive blob and clean checkout

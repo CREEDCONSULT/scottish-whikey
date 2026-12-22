@@ -88,3 +88,7 @@ https://github.com/CREEDCONSULT/scottish-whikey.git • native clone failed cert
 - 2026-12-22T05:47:36Z | E03 | Test packaging and compare extracted files | 62 files, 165 links and inputs checked, 0 broken • 22 contracts, 60 strict inputs, 35 slots, cold walk and isolated extraction passed
 - 2026-12-22T05:47:36Z | E04 | Finalize local handoff, rebuild and verify ZIP | 62 files, 165 links and inputs checked, 0 broken • 22 contracts, 60 strict inputs, 35 slots, cold walk and isolated extraction passed
 - 2026-12-22T05:47:36Z | E | Files touched • 02_handoffs/OPEN_TASKS.md, 02_handoffs/RUN_LOG.md, 02_handoffs/RUN_STATE.md, dist/scottish-whiskey-icm-run1.zip | local delivery validated, remote access outstanding
+
+- 2026-12-22T11:44:09Z | R01 | State and queue read first. GitHub metadata confirmed exact public target and default main. No branches, main returned 409 empty. Native ls-remote failed certificate verification. Earlier E push also failed TLS. No existing target files to reconcile at inspection.
+- 2026-12-22T11:44:09Z | R02 | GitHub refused initial checkpoint creation, HTTP 403 Resource not accessible by integration. Main still empty on verification. No owner installation reported as manageable. No changes to remote permissions.
+- 2026-12-22T11:44:09Z | R02 | Updated state, queue, journal and governance. Added _tools/run1_gate.py for exact committed marker, all walk rows, archive CRC and byte parity, and remote SHA. Local pilot unchanged. No Run 2 work started.
