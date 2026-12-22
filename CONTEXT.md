@@ -25,6 +25,8 @@ Human check / quality gate — The operator follows the selected output back to 
 
 ## Episode sequence
 
+- [Intake](00_intake/CONTEXT.md)
+
 - [Qualify a story or sponsor brief](03_research/CONTEXT.md)
 - [Choose the narrative and offer](04_editorial/CONTEXT.md)
 - [Specify brand and character continuity](05_identity/CONTEXT.md)

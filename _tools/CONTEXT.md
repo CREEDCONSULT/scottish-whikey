@@ -16,6 +16,10 @@ Load only these inputs. Skip unrelated campaigns, prior versions and raw media.
 2. From root run `python3 -I _tools/links.py`.
 3. Use `python3 -I _tools/index.py 01_governance` to rebuild the governance catalog.
 
+4. Run `python3 -I _tools/audit.py` to check contracts, cursor, chain and asset dependencies.
+5. Run `python3 -I _tools/test_run1.py` in a pristine Run 1 checkout to test failure paths.
+6. Follow the [distribution contract](../dist/CONTEXT.md) after staging.
+
 ## Outputs
 - [Governance catalog](../01_governance/_index.md) and recorded validation result.
 

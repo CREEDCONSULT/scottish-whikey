@@ -77,3 +77,14 @@ https://github.com/CREEDCONSULT/scottish-whikey.git • native clone failed cert
 - 2026-12-22T05:45:35Z | D03 | Write kickoff, execution prompt and agent gate | 60 files, 159 links and inputs checked, 0 broken
 - 2026-12-22T05:45:35Z | D04 | Validate templates, slot graph and indexes | 60 files, 159 links and inputs checked, 0 broken
 - 2026-12-22T05:45:35Z | D | Files touched • 02_handoffs/OPEN_TASKS.md, 02_handoffs/RUN_LOG.md, 02_handoffs/RUN_STATE.md | prepare 35 asset contracts and reusable forms
+- 2026-12-22T05:46:44Z | GIT | 48096867422900f679d2f9baab49145dbbaa3799 | git push failed TLS chain verification, remote reconciliation pending R01
+- 2026-12-22T05:47:36Z | E01 | audit.py initially rejected underscore status. Updated status grammar. Strict validation passes including every template link and every working input. No detected secret patterns or finished media.
+- 2026-12-22T05:47:36Z | E02 | test_run1.py | six damaged fixtures refused, duplicate record and unapproved upstream refused, isolated positive walk passed. Removed trailing blank line from README and linked intake.
+- 2026-12-22T05:47:36Z | E03 | package.py | 92 members compared byte for byte, CRC and isolated audit passed. Final archive is regenerated after the state update. Git stores its digest outside the archived contents.
+- 2026-12-22T05:47:36Z | E | Staged paths | 02_handoffs/RUN_LOG.md, 02_handoffs/WALK_TEST_REPORT.md, AGENTS.md, CONTEXT.md, README.md, _tools/CONTEXT.md, _tools/audit.py, _tools/new_episode.py, _tools/package.py, _tools/test_run1.py, dist/CONTEXT.md, dist/scottish-whiskey-icm-run1.zip
+- 2026-12-22T05:47:36Z | R01 | Authenticated target recheck still returned 404. TLS verification remains enabled. No alternate repository or remote inventory assumed.
+- 2026-12-22T05:47:36Z | E01 | Run strict structural, link and integrity checks | 62 files, 165 links and inputs checked, 0 broken • 22 contracts, 60 strict inputs, 35 slots, cold walk and isolated extraction passed
+- 2026-12-22T05:47:36Z | E02 | Cold walk all stages and resolve defects | 62 files, 165 links and inputs checked, 0 broken • 22 contracts, 60 strict inputs, 35 slots, cold walk and isolated extraction passed
+- 2026-12-22T05:47:36Z | E03 | Test packaging and compare extracted files | 62 files, 165 links and inputs checked, 0 broken • 22 contracts, 60 strict inputs, 35 slots, cold walk and isolated extraction passed
+- 2026-12-22T05:47:36Z | E04 | Finalize local handoff, rebuild and verify ZIP | 62 files, 165 links and inputs checked, 0 broken • 22 contracts, 60 strict inputs, 35 slots, cold walk and isolated extraction passed
+- 2026-12-22T05:47:36Z | E | Files touched • 02_handoffs/OPEN_TASKS.md, 02_handoffs/RUN_LOG.md, 02_handoffs/RUN_STATE.md, dist/scottish-whiskey-icm-run1.zip | local delivery validated, remote access outstanding

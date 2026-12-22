@@ -21,3 +21,5 @@ Resume in order → [state](02_handoffs/RUN_STATE.md) → [queue](02_handoffs/OP
 | Start another episode or create a card | [Templates](_templates/CONTEXT.md) · [Schema](01_governance/schema.md) |
 | Start Run 2 | [Kickoff](run2_prep/kickoff.md) · [Prompt](run2_prep/prompt.md) |
 | Find a visual slot or check prerequisites | [Manifest](run2_prep/manifest.md) |
+| Verify or rebuild ZIP | [Distribution](dist/CONTEXT.md) |
+| Inspect cold walk and regressions | [Walk report](02_handoffs/WALK_TEST_REPORT.md) |

@@ -14,3 +14,6 @@ Use the Run 2 row of the router. Read its kickoff and copy the execution prompt 
 
 ## Local checks
 Run `python3 -I _tools/links.py`. Use the [tool guide](_tools/CONTEXT.md) for validation and packaging. To recover from the companion Git bundle, clone it into an empty directory with `git clone scottish-whiskey-run1.bundle sw-recovery`. Inspect the recorded handoffs before configuring the exact target as origin. ZIP users can validate directly after extraction.
+
+## Copy a unit
+Run `python3 -I _tools/new_episode.py SW-E002 00` for an unused episode. Replace the new intake’s example source with a real commission. Complete its fields, submit for review and record the decision. After approval set the record status to approved and write a sibling verdict with pass on its first line. Use the same command with 03, then 04 through 09 one at a time. Each call checks the prior record and refuses to overwrite. A human still verifies signed evidence. The audit and packaging scripts target the Run 1 baseline. Keep later work in its own revision.
