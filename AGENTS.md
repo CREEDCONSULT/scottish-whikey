@@ -23,3 +23,4 @@ Resume in order → [state](02_handoffs/RUN_STATE.md) → [queue](02_handoffs/OP
 | Find a visual slot or check prerequisites | [Manifest](run2_prep/manifest.md) |
 | Verify or rebuild ZIP | [Distribution](dist/CONTEXT.md) |
 | Inspect cold walk and regressions | [Walk report](02_handoffs/WALK_TEST_REPORT.md) |
+| Inspect Run 2 assets and decisions | [Review workspace](run2/CONTEXT.md) · [Asset ledger](run2/output/CONTEXT.md) |

@@ -37,15 +37,15 @@ Use [x] for passed, [~] for active, [ ] for ready or queued, [!] for a blocked d
 
 ## Run 2 • build and check review editions
 
-- [~] B01 Five named colors and type scale
-- [ ] B02 Headline, caption and numeral proof
-- [ ] B03 Full horizontal name
-- [ ] B04 Compact two-line lockup
-- [ ] B05 Small SW symbol
-- [ ] B06 Ink mark on light
-- [ ] B07 Paper mark on dark
-- [ ] B08 Usage and accessibility
-- [ ] C01 Neutral portrait
+- [x] B01 Five named colors and type scale
+- [x] B02 Headline, caption and numeral proof
+- [x] B03 Full horizontal name
+- [x] B04 Compact two-line lockup
+- [x] B05 Small SW symbol
+- [x] B06 Ink mark on light
+- [x] B07 Paper mark on dark
+- [x] B08 Usage and accessibility
+- [~] C01 Neutral portrait
 - [ ] C02 Left three-quarter
 - [ ] C03 Right three-quarter
 - [ ] C04 Side profile

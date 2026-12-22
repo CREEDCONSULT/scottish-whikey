@@ -1,0 +1,48 @@
+{
+  "colors": {
+    "Ink": "#101719",
+    "Paper": "#F2EDE3",
+    "Brass": "#B78B51",
+    "Slate": "#556369",
+    "Mint": "#A4D7C9"
+  },
+  "contrast": {
+    "Ink/Paper": 15.53,
+    "Ink/Slate": 2.91,
+    "Ink/Mint": 11.34,
+    "Paper/Slate": 5.33,
+    "Brass/Ink": 5.89,
+    "Brass/Paper": 2.64,
+    "Brass/Slate": 2.02,
+    "Brass/Mint": 1.93,
+    "Mint/Paper": 1.37,
+    "Mint/Slate": 3.89
+  },
+  "body_min": 4.5,
+  "display": {
+    "family": "Barlow Condensed",
+    "weight": 700,
+    "fallback": "sans-serif",
+    "title_px": 144,
+    "subhead_px": 84
+  },
+  "copy": {
+    "family": "Lato",
+    "weight": 700,
+    "fallback": "Arial",
+    "caption_px": 54,
+    "leading_px": 66,
+    "disclosure_px": 48
+  },
+  "frame": [
+    1080,
+    1920
+  ],
+  "live_area_xywh": [
+    90,
+    240,
+    810,
+    1220
+  ],
+  "unit": "px"
+}

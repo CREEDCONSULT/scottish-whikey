@@ -105,3 +105,21 @@ https://github.com/CREEDCONSULT/scottish-whikey.git • native clone failed cert
 - 2026-12-22T11:53:20Z | R04 | Verified published parent tip, state, queue, walk and ZIP blob. Extracted remote ZIP in isolation and verified 93 members, 22 contracts and all regression cases. Verify enclosing revision again at the transition and record its receipt in the next journal entry.
 - 2026-12-22T11:53:28Z | R04 | Closed-queue negative test detected an unchecked missing cursor. Tightened _tools/audit.py to require a cursor and every task checked at completion. Reran regression cases.
 - 2026-12-22T11:53:56Z | R04 | Published a78ac5455a2d368430850e2cafe543415e47342c. Authenticated main verified, committed state marker and passed walk match, 93 files checked in extracted published archive. Gate open. Appended tasks in OPEN_TASKS.md and set RUN_STATE.md.
+
+- 2026-12-22T12:00:06Z | B | Verified preceding publication ec90183aebec6435aee4bff4df2c4b686ae9f0e3. Updated shared queue, checkpoint, decisions and run2 routes. Per-slot entries include the named artifact plus card.md, prompt.md, qa.md, CONTEXT.md and check.md in its version folder and a slot contract above.
+
+- 2026-12-22T12:00:06Z | B01 | run2/output/b01/v01/design-tokens.json | 1080x1920 design canvas • decoded • SHA-256 14302c5460aaf56a1247e588233331556560188c4f0cf9d3ae3deb584fe09d7e • review
+
+- 2026-12-22T12:00:06Z | B02 | run2/output/b02/v01/type-specimen.pdf | 1 pages at 600x800 pt • decoded • SHA-256 d3e2786953482537960644a53d7144722ee3e6ac0f5e625765d89978b588864c • review
+
+- 2026-12-22T12:00:06Z | B03 | run2/output/b03/v01/wordmark.svg | 7952x1040 • decoded • SHA-256 5fd8bc0532cef284fa1f38be042ec73438290f4a8284b12e62279659952c2dc4 • review
+
+- 2026-12-22T12:00:06Z | B04 | run2/output/b04/v01/stacked.svg | 4140x1880 • decoded • SHA-256 a1f3dfade783a709f26bbe769aa9f61d9071021022544698ea3ecbbb6efeda99 • review
+
+- 2026-12-22T12:00:06Z | B05 | run2/output/b05/v01/monogram.svg | 1285x1285 • decoded • SHA-256 6b0a55c9e4ae50b761f5ab3dd96741479a04ecf2a9b999bfc7e1c9b0cde1b3e5 • review
+
+- 2026-12-22T12:00:06Z | B06 | run2/output/b06/v01/mono-dark.svg | 7952x1040 • decoded • SHA-256 fa6eaf107e70b083d9cfaee375d7bac213c7dd0a12149741ff30bfd3096eb2bd • review
+
+- 2026-12-22T12:00:06Z | B07 | run2/output/b07/v01/mono-light.svg | 7952x1040 • decoded • SHA-256 6cf7ab570edc1332bbc8f8e3e07e8b62e0067fc608abd50c53b545e3cd740c3b • review
+
+- 2026-12-22T12:00:06Z | B08 | run2/output/b08/v01/brand-guide.pdf | 2 pages at 600x800 pt • decoded • SHA-256 c97e83e555cf79ff5b6052a33d5307fed9df9e179020d2738b0889b59c6ccfa6 • review

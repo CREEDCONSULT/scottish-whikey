@@ -13,3 +13,22 @@ status: tracking
 - [ASSUMPTION] D / Use private external references and no paid generation by default. Slot file names describe prospective Run 2 outputs. They are neither live inputs nor existing assets.
 
 - 2026-12-22T11:53:20Z | R02 | Native transport TLS verification failed. Used authenticated connector, compared file tree IDs and checked published blobs. Remote SHA is canonical. Local SHA is a recovery identifier.
+
+- [ASSUMPTION] Run 2 order authorizes generating and committing review editions. The original manifest remains the approval standard for canon and release. In this pass technical dependencies may reference review versions. Owner signoff, third-party licensing and use in advertising remain separate.
+- [ASSUMPTION] No incremental paid services. CAD 0 records external spend, excluding software subscriptions and staff time. Use project IDs only for private source materials.
+
+- 2026-12-22T12:00:06Z | B01 | Ten foreground pairs computed from linear sRGB. Paper on Ink reads 15.53 to 1. Keep Brass on Paper decorative.
+
+- 2026-12-22T12:00:06Z | B02 | Barlow Condensed Bold and Lato Bold use SIL OFL 1.1 per their installed records. Both sample lines fit the 250 px text field at 360 px.
+
+- 2026-12-22T12:00:06Z | B03 | Two outlined words flank brass pause bars. At 240 px the spelling and counters remain visible.
+
+- 2026-12-22T12:00:06Z | B04 | Brass bars follow the second line. The 160 px raster retains both words and outer margins.
+
+- 2026-12-22T12:00:06Z | B05 | The 32 px proof resolves S and W separately above a single brass rule.
+
+- 2026-12-22T12:00:06Z | B06 | One Ink fill carries both pause bars and letters against Paper. Counters remain open at 240 px.
+
+- 2026-12-22T12:00:06Z | B07 | One Paper fill on transparency. Proof on Ink keeps the central gap clear at 240 px.
+
+- 2026-12-22T12:00:06Z | B08 | Two pages show the small marks and minimum widths, clear area, mono panels and the failed Brass on Paper combination.
