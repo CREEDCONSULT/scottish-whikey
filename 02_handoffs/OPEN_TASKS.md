@@ -14,15 +14,15 @@ Use [x] for passed, [~] for active, [ ] for ready or queued, [!] for a blocked d
 - [x] B02 Specify charter, decision rights and phase boundaries
 - [x] B03 Define recovery, versioning and cross-agent transfer
 - [x] B04 Install licensed ICM checks and verify routes
-- [~] C01 Scope the episode and qualify the evidence
-- [ ] C02 Define narrative options and commercial fit
-- [ ] C03 Specify character and brand constraints
-- [ ] C04 Design shot production and QA
-- [ ] C05 Define packaging and disclosure checks
-- [ ] C06 Design feedback and intervention rules
-- [ ] C07 Specify retention, versioning and restore
-- [ ] C08 Connect editable pilot outputs and test stage routes
-- [ ] D01 Define metadata and instantiate reusable templates
+- [x] C01 Scope the episode and qualify the evidence
+- [x] C02 Define narrative options and commercial fit
+- [x] C03 Specify character and brand constraints
+- [x] C04 Design shot production and QA
+- [x] C05 Define packaging and disclosure checks
+- [x] C06 Design feedback and intervention rules
+- [x] C07 Specify retention, versioning and restore
+- [x] C08 Connect editable pilot outputs and test stage routes
+- [~] D01 Define metadata and instantiate reusable templates
 - [ ] D02 Enumerate Run 2 assets, sidecars and dependency order
 - [ ] D03 Write kickoff, execution prompt and agent gate
 - [ ] D04 Validate templates, slot graph and indexes

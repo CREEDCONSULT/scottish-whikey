@@ -22,3 +22,13 @@ Load only these inputs. Skip unrelated campaigns, prior versions and raw media.
 
 ## Check
 Human check / quality gate — The operator follows the selected output back to a passing check for its own version.
+
+## Episode sequence
+
+- [Qualify a story or sponsor brief](03_research/CONTEXT.md)
+- [Choose the narrative and offer](04_editorial/CONTEXT.md)
+- [Specify brand and character continuity](05_identity/CONTEXT.md)
+- [Prepare shots and inspect assets](06_production/CONTEXT.md)
+- [Package, distribute and verify receipt](07_release/CONTEXT.md)
+- [Measure response and select a revision](08_measurement/CONTEXT.md)
+- [Preserve a version and test restoration](09_archive/CONTEXT.md)

@@ -10,3 +10,11 @@ Resume in order → [state](02_handoffs/RUN_STATE.md) → [queue](02_handoffs/OP
 | Recover a checkpoint or switch agents | [Handoff](02_handoffs/CONTEXT.md) |
 | Inspect changes | [Decisions](02_handoffs/DECISIONS_LOG.md) · [Log](02_handoffs/RUN_LOG.md) |
 | Check links | [Tools](_tools/CONTEXT.md) |
+| Capture an incoming idea | [Intake](00_intake/CONTEXT.md) |
+| Qualify a story or sponsor brief | [03_research](03_research/CONTEXT.md) |
+| Choose the narrative and offer | [04_editorial](04_editorial/CONTEXT.md) |
+| Specify brand and character continuity | [05_identity](05_identity/CONTEXT.md) |
+| Prepare shots and inspect assets | [06_production](06_production/CONTEXT.md) |
+| Package, distribute and verify receipt | [07_release](07_release/CONTEXT.md) |
+| Measure response and select a revision | [08_measurement](08_measurement/CONTEXT.md) |
+| Preserve a version and test restoration | [09_archive](09_archive/CONTEXT.md) |
