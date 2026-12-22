@@ -18,3 +18,6 @@ Resume in order → [state](02_handoffs/RUN_STATE.md) → [queue](02_handoffs/OP
 | Package, distribute and verify receipt | [07_release](07_release/CONTEXT.md) |
 | Measure response and select a revision | [08_measurement](08_measurement/CONTEXT.md) |
 | Preserve a version and test restoration | [09_archive](09_archive/CONTEXT.md) |
+| Start another episode or create a card | [Templates](_templates/CONTEXT.md) · [Schema](01_governance/schema.md) |
+| Start Run 2 | [Kickoff](run2_prep/kickoff.md) · [Prompt](run2_prep/prompt.md) |
+| Find a visual slot or check prerequisites | [Manifest](run2_prep/manifest.md) |

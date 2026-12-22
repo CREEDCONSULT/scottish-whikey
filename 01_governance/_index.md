@@ -4,3 +4,4 @@
 - [Charter and division of authority](charter.md) (active)
 - [Recover work and preserve history](continuity.md) (active)
 - [Decide whether work advances](gates.md) (active)
+- [Metadata contract and copy rules](schema.md) (active)
