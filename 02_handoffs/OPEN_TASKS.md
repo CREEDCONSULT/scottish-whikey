@@ -10,11 +10,11 @@ Use [x] for passed, [~] for active, [ ] for ready or queued, [!] for a blocked d
 - [x] A02 Verify source snapshot against GitHub and inspect routed method
 - [x] A03 Inventory local staging tree and audit remote availability
 - [x] A04 Create state, decisions, history and recovery queue
-- [~] B01 Write root routing and resume protocol
-- [ ] B02 Specify charter, decision rights and phase boundaries
-- [ ] B03 Define recovery, versioning and cross-agent transfer
-- [ ] B04 Install licensed ICM checks and verify routes
-- [ ] C01 Scope the episode and qualify the evidence
+- [x] B01 Write root routing and resume protocol
+- [x] B02 Specify charter, decision rights and phase boundaries
+- [x] B03 Define recovery, versioning and cross-agent transfer
+- [x] B04 Install licensed ICM checks and verify routes
+- [~] C01 Scope the episode and qualify the evidence
 - [ ] C02 Define narrative options and commercial fit
 - [ ] C03 Specify character and brand constraints
 - [ ] C04 Design shot production and QA

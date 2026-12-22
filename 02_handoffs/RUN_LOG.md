@@ -52,3 +52,9 @@ https://github.com/CREEDCONSULT/scottish-whikey.git • native clone failed cert
 - 2026-12-22T05:39:57Z | A03 | Inventory local staging tree and audit remote availability | 25 matching upstream blobs, queue initialized, remote blocked
 - 2026-12-22T05:39:57Z | A04 | Create state, decisions, history and recovery queue | 25 matching upstream blobs, queue initialized, remote blocked
 - 2026-12-22T05:39:57Z | A | Files touched • 02_handoffs/DECISIONS_LOG.md, 02_handoffs/OPEN_TASKS.md, 02_handoffs/RUN_LOG.md, 02_handoffs/RUN_STATE.md | Source and checkpoint audit
+- 2026-12-22T05:41:10Z | GIT | 6db7ed35131361b96011c7fa3614c91a00dcde2d | git push failed TLS chain verification, remote reconciliation pending R01
+- 2026-12-22T05:41:10Z | B01 | Write root routing and resume protocol | 18 files, 43 links and inputs checked, 0 broken
+- 2026-12-22T05:41:10Z | B02 | Specify charter, decision rights and phase boundaries | 18 files, 43 links and inputs checked, 0 broken
+- 2026-12-22T05:41:10Z | B03 | Define recovery, versioning and cross-agent transfer | 18 files, 43 links and inputs checked, 0 broken
+- 2026-12-22T05:41:10Z | B04 | Install licensed ICM checks and verify routes | 18 files, 43 links and inputs checked, 0 broken
+- 2026-12-22T05:41:10Z | B | Files touched • .gitignore, 01_governance/CONTEXT.md, 01_governance/_index.md, 01_governance/charter.md, 01_governance/continuity.md, 01_governance/gates.md, 02_handoffs/CONTEXT.md, 02_handoffs/OPEN_TASKS.md, 02_handoffs/RUN_LOG.md, 02_handoffs/RUN_STATE.md, AGENTS.md, ASTRA.md, CHATGPT.md, CLAUDE.md, CONTEXT.md, GEMINI.md, README.md, _tools/CONTEXT.md, _tools/LICENSE, _tools/index.py, _tools/links.py | route work and define approvals
