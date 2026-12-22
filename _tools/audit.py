@@ -63,7 +63,7 @@ def audit():
     ids=re.findall(r'^- \[[x ~!]\] (\w+)',tasks,re.M)
     require(len(ids)==len(set(ids)) and len(ids)>=28,'task IDs')
     remaining=re.findall(r'^- \[[~ ]\] (\w+)',tasks,re.M)
-    require(('Exact next step '+remaining[0] in state) if remaining else ('STATUS: RUN_1_COMPLETE' in state),'cursor')
+    require(('Exact next step '+remaining[0] in state) if remaining else ('STATUS: RUN_1_COMPLETE' in state and 'Exact next step' in state and len(re.findall(r'^- \[x\] ',tasks,re.M))==len(ids)),'cursor')
     for f in ['CLAUDE','GEMINI','ASTRA','CHATGPT']:
         require(len(read(f+'.md').splitlines())==1 and 'AGENTS.md' in read(f+'.md'),f)
     for p in root.rglob('*'):

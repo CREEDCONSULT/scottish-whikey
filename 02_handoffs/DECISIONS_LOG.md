@@ -11,3 +11,5 @@ status: tracking
 - [ASSUMPTION] C / Use The Meeting as an uncommissioned pilot. Namespace episodes SW-E to distinguish persona SW-001. Hold production while identity evidence is missing.
 - [ASSUMPTION] D / Preserve Dante’s appearance with a distinct wardrobe and delivery. Neutral English performance for planning. Review accent, wardrobe, palette, public naming and commercial clearance before locking the brand.
 - [ASSUMPTION] D / Use private external references and no paid generation by default. Slot file names describe prospective Run 2 outputs. They are neither live inputs nor existing assets.
+
+- 2026-12-22T11:53:20Z | R02 | Native transport TLS verification failed. Used authenticated connector, compared file tree IDs and checked published blobs. Remote SHA is canonical. Local SHA is a recovery identifier.

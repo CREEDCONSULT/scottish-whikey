@@ -92,3 +92,15 @@ https://github.com/CREEDCONSULT/scottish-whikey.git • native clone failed cert
 - 2026-12-22T11:44:09Z | R01 | State and queue read first. GitHub metadata confirmed exact public target and default main. No branches, main returned 409 empty. Native ls-remote failed certificate verification. Earlier E push also failed TLS. No existing target files to reconcile at inspection.
 - 2026-12-22T11:44:09Z | R02 | GitHub refused initial checkpoint creation, HTTP 403 Resource not accessible by integration. Main still empty on verification. No owner installation reported as manageable. No changes to remote permissions.
 - 2026-12-22T11:44:09Z | R02 | Updated state, queue, journal and governance. Added _tools/run1_gate.py for exact committed marker, all walk rows, archive CRC and byte parity, and remote SHA. Local pilot unchanged. No Run 2 work started.
+
+- 2026-12-22T11:53:20Z | R02 | Confirmed empty main and new owner installation. Replayed seven local snapshots through authenticated GitHub Git Data operations. All seven tree IDs matched exactly. No force updates. Mapping below.
+  - 4809686 → c01072acbfd8916341c342586b943b2ddf920ad4
+  - 6db7ed3 → 8f05d7109c240854a114851a7e41eb06f7a28e49
+  - aa530b3 → 45a18f4533b816a64eb2ef23b13d3f2ba36a20fb
+  - 2c62bc4 → b606a20e63395e2ec79b35195c786fc4910ad06e
+  - c57edb2 → 065846c37e81b7404590aba5726218dd7ab60822
+  - 7b95359 → c2f2b789d79bf2631b49171fb2727c12766457ae
+  - 017c701 → 2feb705920f8f1820cacd309fdb8b8fb7459258f
+- 2026-12-22T11:53:20Z | R03 | RUN_STATE.md, OPEN_TASKS.md, RUN_LOG.md and DECISIONS_LOG.md updated for release. Rebuild dist/scottish-whiskey-icm-run1.zip using the staged source and verify before commit.
+- 2026-12-22T11:53:20Z | R04 | Verified published parent tip, state, queue, walk and ZIP blob. Extracted remote ZIP in isolation and verified 93 members, 22 contracts and all regression cases. Verify enclosing revision again at the transition and record its receipt in the next journal entry.
+- 2026-12-22T11:53:28Z | R04 | Closed-queue negative test detected an unchecked missing cursor. Tightened _tools/audit.py to require a cursor and every task checked at completion. Reran regression cases.
